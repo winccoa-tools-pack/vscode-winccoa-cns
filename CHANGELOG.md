@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.2] - 2026-12-23
+
+### Changed
+
+- deps-dev(deps-dev): bump @vscode/test-electron from 2.5.2 to 4.0.0 (#65)
+- deps-dev(deps-dev): bump glob from 14.0.6 to 15.0.8 (#62)
+- bump @winccoa-tools-pack/npm-winccoa-core (#64)
+- deps-dev(deps-dev): bump @types/node (#60)
+- deps-dev(deps-dev): bump mocha from 11.7.5 to 12.0.3 (#63)
+- deps-dev(deps-dev): bump the dev-tools group with 6 updates (#61)
+- deps-dev(deps-dev): bump typescript from 5.9.3 to 6.0.3 (#2)
+- add pull request activity labels (#59)
+
 ## [0.2.1] - 2026-03-23
 
 ### Fixed
