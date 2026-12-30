@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.3] - 2026-12-30
+
+### Fixed
+
+- update PR activity workflow to v1.0.1 (#75)
+
+### Changed
+
+- deps-dev(deps-dev): bump browserslist from 4.28.1 to 4.30.0 (#38)
+- deps-dev(deps-dev): bump the dev-tools group across 1 directory with 3 updates (#70)
+- deps-dev(deps-dev): bump glob from 15.0.8 to 15.0.12 (#74)
+- deps-dev(deps-dev): bump globals from 17.15.0 to 17.15.1 (#72)
+- deps-dev(deps-dev): bump webpack-cli from 7.3.3 to 8.0.0 (#71)
+- pin PR activity workflow to v1.0.0
+
 ## [0.2.1] - 2026-03-23
 
 ### Fixed
